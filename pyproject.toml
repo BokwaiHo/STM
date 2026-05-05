@@ -1,0 +1,18 @@
+[project]
+name = "structured-turn-memory"
+version = "0.1.0"
+description = "Structured Turn Memory: Slot-Aware Storage, Compression, and Retrieval for Long-Horizon Agent Planning"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "openai>=1.30",
+    "numpy>=1.26",
+    "tiktoken>=0.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
